@@ -1,0 +1,32 @@
+[
+  {
+    "finding": "Science is concentrated",
+    "detail": "HHI peaked at 0.293 in 1990s - above the 0.25 concentrated market threshold",
+    "metric": "0.293 HHI"
+  },
+  {
+    "finding": "USA dominates absolutely",
+    "detail": "292 prizes but only #13 per capita - size masks efficiency gap",
+    "metric": "292 prizes"
+  },
+  {
+    "finding": "Small nations punch hardest",
+    "detail": "Sweden produces 300 prizes per 100M people - 3.4x more efficient than USA",
+    "metric": "300 per 100M"
+  },
+  {
+    "finding": "China chose investment",
+    "detail": "R&D went from 0.65% to 2.55% GDP in 26 years - Nobel prizes will follow",
+    "metric": "+1.90% GDP"
+  },
+  {
+    "finding": "India chose stagnation",
+    "detail": "R&D flat at ~0.64% GDP for 26 years - no pipeline being built",
+    "metric": "-0.01% GDP"
+  },
+  {
+    "finding": "India efficiency gap",
+    "detail": "476x less efficient than Sweden per capita - structural not talent problem",
+    "metric": "476x gap"
+  }
+]

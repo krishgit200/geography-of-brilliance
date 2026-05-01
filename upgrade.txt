@@ -1,0 +1,37 @@
+Global Innovation Intelligence System
+
+mkdir giis
+cd giis
+
+mkdir -p data/raw data/processed
+mkdir -p src/ingestion src/cleaning src/analysis src/utils
+mkdir -p app
+
+touch requirements.txt
+touch app/api.py
+touch app/dashboard.py
+
+touch src/analysis/hhi.py
+touch src/analysis/normalization.py
+touch src/cleaning/clean_countries.py 
+
+mkdir data
+mkdir data\raw
+mkdir data\processed
+
+mkdir src
+mkdir src\ingestion
+mkdir src\cleaning
+mkdir src\analysis
+mkdir src\utils
+
+mkdir app
+
+New-Item requirements.txt
+
+New-Item app\api.py
+New-Item app\dashboard.py
+
+New-Item src\analysis\hhi.py
+New-Item src\analysis\normalization.py
+New-Item src\cleaning\clean_countries.py
